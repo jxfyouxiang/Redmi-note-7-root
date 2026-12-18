@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Framework-only dialog theme (no AndroidX).
+
+        The Activity itself is only a host for an AlertDialog. Its window is
+        made transparent + non-dimming so the user sees just the AlertDialog
+        (which is built with android.R.style.Theme_DeviceDefault_Dialog_Alert
+        in PromptActivity and brings its own dark dialog background and dim).
+        windowNoTitle removes the extra Activity title bar.
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowCloseOnTouchOutside">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KGSL SU 管理器</string>
+    <string name="dialog_title">KGSL SU 授权请求</string>
+    <string name="invalid_title">无效请求</string>
+    <string name="invalid_token_message">缺少或非法的 token，无法处理该授权请求。</string>
+    <string name="invalid_request_message">找不到该 token 对应的请求文件，无法处理该请求。</string>
+    <string name="ok">确定</string>
+    <string name="remember_uid">记住此 UID（以后自动允许）</string>
+    <string name="allow">允许</string>
+    <string name="deny">拒绝</string>
+    <string name="field_uid">请求方 UID：%1$s</string>
+    <string name="field_pid">PID：%1$s</string>
+    <string name="field_package">包名：%1$s</string>
+    <string name="field_process">进程：%1$s</string>
+    <string name="field_shell">Shell：%1$s</string>
+    <string name="field_command">命令：%1$s</string>
+    <string name="interactive_shell">（交互式 shell）</string>
+    <string name="unknown">未知</string>
+    <string name="command_truncated">…（已截断显示，共 %1$d 字符）</string>
+    <string name="write_answer_failed">写入应答文件失败</string>
+</resources>
