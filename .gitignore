@@ -1,0 +1,10 @@
+# local build artifacts (the tested binaries and APK are not committed)
+/exploit/kgsl_v15
+/exploit/build.log
+/su/kgslsu
+/su/kgslsu-manager.apk
+/su/manager/build/
+/su/manager/keystore/
+# OS junk
+.DS_Store
+Thumbs.db
